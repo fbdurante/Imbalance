@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Imbalance: R code for 'Understanding relationships with the Aggregate Zonal Imbalance using copulas'"
+type: software
+authors:
+  - family-names: Durante
+    given-names: Fabrizio
+  - family-names: Gatto
+    given-names: Aurora
+  - family-names: Ravazzolo
+    given-names: Francesco
+repository-code: "https://github.com/fbdurante/Imbalance"
+keywords:
+  - copula
+  - vine copula
+  - dependence modelling
+  - electricity markets
+  - imbalance
+preferred-citation:
+  type: article
+  title: "Understanding relationships with the Aggregate Zonal Imbalance using copulas"
+  authors:
+    - family-names: Durante
+      given-names: Fabrizio
+    - family-names: Gatto
+      given-names: Aurora
+    - family-names: Ravazzolo
+      given-names: Francesco
+  journal: "Statistical Methods & Applications"
+  volume: 33
+  issue: 2
+  year: 2024
+  doi: "10.1007/s10260-023-00736-8"
